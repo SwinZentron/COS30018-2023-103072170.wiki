@@ -15,6 +15,7 @@ This project aims to implement a software system that can predict stock prices. 
 ### Week B.1
 [Task 1 Report.pdf](https://github.com/SwinZentron/COS30018-2023-103072170/blob/main/Week%20B.1/Task%201%20Report.pdf)
 ### Week B.2
+[Task 2 Report.pdf](https://github.com/SwinZentron/COS30018-2023-103072170/blob/main/Week%20B.2/Task%202%20Report.pdf)
 ### Week B.3
 ### Week B.4
 ### Week B.5
